@@ -5,24 +5,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Gabriel Sagrillo Kirmse | Psicólogo Clínico em Vitória - ES</title>
+  <title>Gabriel Sagrillo Kirmse | Psicólogo em Vitória - ES</title>
 
-  <meta name="description" content="Gabriel Sagrillo Kirmse, psicólogo clínico em Jardim Camburi, Vitória-ES. Psicoterapia presencial e online para adolescentes e adultos.">
-  <meta name="author" content="Gabriel Sagrillo Kirmse">
-  <meta name="theme-color" content="#263D50">
+  <meta name="description" content="Gabriel Sagrillo Kirmse, psicólogo clínico em Jardim Camburi, Vitória-ES. Atendimento psicológico presencial e online para adolescentes e adultos.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --azul: #263D50;
-      --azul-claro: #40596D;
-      --areia: #B5967E;
-      --fundo: #F5F3EF;
+      --azul: #243C52;
+      --azul-claro: #526D82;
+      --areia: #D8C7B5;
+      --fundo: #F7F5F1;
       --branco: #FFFFFF;
-      --texto: #424B52;
+      --texto: #454B50;
     }
 
     * {
@@ -40,285 +38,309 @@
       background: var(--fundo);
       color: var(--texto);
       line-height: 1.8;
-      font-size: 17px;
     }
 
-    .container {
-      width: 88%;
-      max-width: 1160px;
-      margin: auto;
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      color: var(--azul);
+      line-height: 1.15;
     }
 
     header {
-      padding: 19px 0;
-      background: var(--fundo);
-    }
-
-    .header-content {
+      width: 100%;
+      padding: 20px 8%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 25px;
+      background: var(--fundo);
     }
 
     .logo {
-      color: var(--azul);
       font-family: 'Cormorant Garamond', serif;
-      font-size: 27px;
-      font-weight: 700;
-      line-height: 1.1;
+      font-size: 25px;
+      color: var(--azul);
+      text-decoration: none;
     }
 
     nav {
       display: flex;
-      gap: 25px;
-      flex-wrap: wrap;
+      gap: 27px;
     }
 
     nav a {
-      text-decoration: none;
       color: var(--azul);
-      font-size: 13px;
-      font-weight: 600;
-      transition: color .2s;
+      text-decoration: none;
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
     }
 
     nav a:hover {
-      color: var(--areia);
+      color: var(--azul-claro);
+    }
+
+    section {
+      padding: 58px 9%;
     }
 
     .hero {
-      padding: 48px 0 55px;
-    }
-
-    .hero-content {
+      min-height: 490px;
       display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
+      grid-template-columns: 1.05fr 0.95fr;
       align-items: center;
-      gap: 48px;
+      gap: 42px;
+      padding-top: 35px;
+      padding-bottom: 42px;
     }
 
-    .hero-text h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(44px, 5vw, 62px);
-      color: var(--azul);
-      line-height: 1.08;
-      margin-bottom: 20px;
-      font-weight: 600;
+    .hero-text {
+      max-width: 510px;
     }
 
-    .hero-text p {
-      font-size: 18px;
+    .hero h1 {
+      font-size: clamp(43px, 5vw, 62px);
+      margin-bottom: 17px;
+    }
+
+    .hero p {
+      font-size: 14px;
       line-height: 1.9;
-      max-width: 490px;
-      margin-bottom: 27px;
+      margin-bottom: 25px;
     }
 
-    .hero-photo {
-      display: block;
+    .hero-image {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .hero-image img {
       width: 100%;
-      max-width: 460px;
+      max-width: 440px;
       max-height: 340px;
       height: auto;
       object-fit: contain;
-      object-position: center;
+      display: block;
       border-radius: 3px;
-      margin-left: auto;
     }
 
     .button {
       display: inline-block;
-      padding: 13px 25px;
       background: var(--azul);
-      color: white;
+      color: var(--branco);
       text-decoration: none;
-      border-radius: 2px;
-      font-size: 14px;
-      font-weight: 600;
-      transition: background .2s;
+      padding: 12px 25px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: 0.3s;
     }
 
     .button:hover {
       background: var(--azul-claro);
     }
 
-    section {
-      padding: 48px 0;
-      scroll-margin-top: 20px;
-    }
-
-    .section-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 43px;
-      font-weight: 600;
-      color: var(--azul);
-      line-height: 1.2;
-      margin-bottom: 18px;
-    }
-
-    .section-text {
-      font-size: 17px;
-      line-height: 1.9;
-      max-width: 850px;
-    }
-
     .about {
       background: var(--branco);
-    }
-
-    .about-content {
       display: grid;
-      grid-template-columns: 280px 1fr;
+      grid-template-columns: 0.8fr 1.2fr;
       align-items: center;
-      gap: 48px;
+      gap: 55px;
     }
 
-    .about-photo {
+    .about-image img {
       width: 100%;
-      height: 340px;
+      max-width: 340px;
+      display: block;
       object-fit: cover;
-      object-position: center;
       border-radius: 3px;
     }
 
-    .about-text p {
-      margin-bottom: 15px;
+    .about-content h2,
+    .section-title {
+      font-size: 43px;
+      margin-bottom: 19px;
+    }
+
+    .about-content p {
+      font-size: 13px;
+      margin-bottom: 14px;
+      line-height: 1.9;
+    }
+
+    .formation {
+      margin-top: 22px;
+      padding-top: 17px;
+      border-top: 1px solid #E5DED6;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .therapy {
+      text-align: center;
+      max-width: 950px;
+      margin: 0 auto;
+    }
+
+    .therapy p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 13px;
+      line-height: 2;
     }
 
     .services {
-      background: var(--fundo);
+      background: #EDEAE4;
+      text-align: center;
     }
 
-    .service-grid {
+    .services-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      margin-top: 25px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      max-width: 850px;
+      margin: 30px auto 0;
     }
 
-    .service-item {
-      background: var(--branco);
-      padding: 25px 28px;
-      border-left: 3px solid var(--areia);
+    .service {
+      background: var(--fundo);
+      padding: 30px 25px;
+      text-align: left;
     }
 
-    .service-item h3 {
-      font-family: 'Cormorant Garamond', serif;
+    .service h3 {
       font-size: 27px;
-      color: var(--azul);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
-    .service-item p {
-      font-size: 16px;
-      line-height: 1.8;
+    .service p {
+      font-size: 12px;
+      line-height: 1.9;
     }
 
     .contact {
+      text-align: center;
       background: var(--azul);
       color: var(--branco);
     }
 
-    .contact .section-title {
+    .contact h2 {
       color: var(--branco);
+      font-size: 43px;
+      margin-bottom: 15px;
     }
 
     .contact p {
-      font-size: 17px;
-      margin-bottom: 12px;
-    }
-
-    .contact a {
-      color: var(--branco);
+      font-size: 13px;
+      margin-bottom: 23px;
     }
 
     .contact .button {
       background: var(--areia);
       color: var(--azul);
-      margin-top: 15px;
     }
 
     .contact .button:hover {
-      background: #C6A991;
+      background: var(--branco);
+    }
+
+    .address {
+      margin-top: 28px;
+      font-size: 12px;
+      line-height: 1.9;
     }
 
     footer {
-      background: var(--azul);
-      color: rgba(255,255,255,.75);
+      background: #1B3042;
+      color: #E5E5E5;
       text-align: center;
-      padding: 18px;
+      padding: 20px;
+      font-size: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 23px;
+      bottom: 23px;
+      z-index: 10;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 30px;
       font-size: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.15);
     }
 
     @media (max-width: 760px) {
-      body {
-        font-size: 16px;
-      }
-
-      .container {
-        width: 90%;
-      }
-
-      .header-content {
+      header {
         flex-direction: column;
-        gap: 15px;
+        gap: 12px;
+        padding: 17px 5%;
       }
 
       nav {
+        gap: 13px;
+        flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
       }
 
-      .hero {
-        padding: 32px 0 38px;
-      }
-
-      .hero-content,
-      .about-content,
-      .service-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-content {
-        gap: 25px;
-      }
-
-      .hero-text h1 {
-        font-size: 46px;
-      }
-
-      .hero-text p,
-      .section-text {
-        font-size: 16px;
-      }
-
-      .hero-photo {
-        max-width: 100%;
-        max-height: 300px;
-        width: 100%;
-        height: auto;
-        object-fit: contain;
+      nav a {
+        font-size: 9px;
       }
 
       section {
-        padding: 35px 0;
+        padding: 43px 7%;
       }
 
-      .section-title {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 25px;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin: 0 auto;
+      }
+
+      .hero h1 {
+        font-size: 46px;
+      }
+
+      .hero-image {
+        justify-content: center;
+      }
+
+      .hero-image img {
+        max-width: 100%;
+        max-height: 300px;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .about-image {
+        text-align: center;
+      }
+
+      .about-image img {
+        margin: 0 auto;
+        max-width: 280px;
+      }
+
+      .about-content h2,
+      .section-title,
+      .contact h2 {
         font-size: 37px;
       }
 
-      .about-content {
-        gap: 22px;
-      }
-
-      .about-photo {
-        max-width: 280px;
-        height: auto;
-      }
-
-      .service-item {
-        padding: 22px;
+      .services-grid {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -327,157 +349,141 @@
 <body>
 
   <header>
-    <div class="container header-content">
-      <div class="logo">Gabriel Sagrillo Kirmse</div>
+    <a href="#" class="logo">Gabriel Sagrillo Kirmse</a>
 
-      <nav>
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#psicoterapia">Psicoterapia</a>
-        <a href="#empresas">Empresas</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </div>
+    <nav>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#psicoterapia">Psicoterapia</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+    </nav>
   </header>
 
   <main>
-    <section class="hero" id="inicio">
-      <div class="container hero-content">
 
-        <div class="hero-text">
-          <h1>Um espaço para compreender a si mesmo.</h1>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Um espaço para compreender a si mesmo.</h1>
 
-          <p>
-            A psicoterapia é um espaço de escuta, reflexão e
-            autoconhecimento. Um caminho para compreender suas
-            experiências, reconhecer possibilidades e construir
-            novas formas de se relacionar consigo e com o mundo.
-          </p>
+        <p>
+          A psicoterapia é um espaço de escuta, reflexão e autoconhecimento.
+          Um caminho para compreender suas experiências, reconhecer questões
+          importantes e construir novas possibilidades para sua vida.
+        </p>
 
-          <a class="button" href="#contato">Entre em contato</a>
-        </div>
+        <a class="button" href="https://wa.me/5527997950282">
+          Entre em contato
+        </a>
+      </div>
 
-        <div>
-          <img
-            class="hero-photo"
-            src="./consultorio.webp.png"
-            alt="Consultório de psicologia de Gabriel Sagrillo Kirmse">
-        </div>
-
+      <div class="hero-image">
+        <img src="consultorio.webp.png" alt="Ambiente do consultório de psicologia">
       </div>
     </section>
 
     <section class="about" id="sobre">
-      <div class="container about-content">
-
-        <img
-          class="about-photo"
-          src="./gabriel.webp.jpg"
-          alt="Psicólogo Gabriel Sagrillo Kirmse">
-
-        <div class="about-text">
-          <h2 class="section-title">Formação e especializações</h2>
-
-          <p>
-            Graduação em Psicologia.
-          </p>
-
-          <p>
-            Especialização em Psicologia Analítica.
-          </p>
-
-          <p>
-            Especialização em Psicossomática.
-          </p>
-        </div>
-
+      <div class="about-image">
+        <img src="gabriel.webp.jpg" alt="Psicólogo Gabriel Sagrillo Kirmse">
       </div>
-    </section>
 
-    <section class="services" id="psicoterapia">
-      <div class="container">
-        <h2 class="section-title">Psicoterapia</h2>
+      <div class="about-content">
+        <h2>Sobre mim</h2>
 
-        <p class="section-text">
-          A psicoterapia oferece um espaço para olhar com mais
-          atenção para aquilo que sentimos e vivemos. Mais do que
-          buscar respostas imediatas, trata-se de construir
-          possibilidades de compreensão e transformação.
+        <p>
+          Sou Gabriel Sagrillo Kirmse, psicólogo clínico, especialista em
+          Psicologia Analítica e Psicossomática.
         </p>
 
-        <div class="service-grid">
+        <p>
+          Minha formação reúne diferentes perspectivas sobre a experiência
+          humana, permitindo compreender o indivíduo em sua complexidade,
+          considerando aspectos emocionais, psíquicos, relacionais e corporais.
+        </p>
 
-          <div class="service-item">
-            <h3>Atendimento presencial</h3>
-            <p>
-              Unique Mall
-            </p>
-            <p>
-              Av. Armando Duarte Rabello, 126,
-              Jardim Camburi, Vitória – ES,
-              CEP 29092-280.
-            </p>
-          </div>
+        <p>
+          Minha atuação é fundamentada em uma perspectiva que valoriza a
+          singularidade de cada pessoa e a relação entre sua história,
+          seus conflitos e seus modos de existir.
+        </p>
 
-          <div class="service-item">
-            <h3>Atendimento online</h3>
-            <p>
-              Acompanhamento psicológico online, com acolhimento
-              e cuidado, independentemente da localização.
-            </p>
-          </div>
-
+        <div class="formation">
+          <strong>Formação</strong><br>
+          Psicologia — Universidade Vila Velha (UVV)<br>
+          Especialização em Psicologia Analítica<br>
+          Especialização em Psicossomática
         </div>
       </div>
     </section>
 
-    <section class="about" id="empresas">
-      <div class="container">
-        <h2 class="section-title">Psicologia nas empresas</h2>
+    <section class="therapy" id="psicoterapia">
+      <h2 class="section-title">Psicoterapia</h2>
 
-        <p class="section-text">
-          A saúde mental também se constrói nos ambientes de trabalho.
-          Desenvolvo palestras, workshops, cursos e consultorias
-          voltados à saúde emocional, às relações interpessoais
-          e ao desenvolvimento humano nas organizações.
-        </p>
+      <p>
+        Cada pessoa chega à terapia com uma história, questões e experiências
+        próprias. O processo terapêutico oferece a possibilidade de olhar para
+        aquilo que causa sofrimento, compreender padrões e conflitos e ampliar
+        a percepção sobre si mesmo e sobre suas relações.
+      </p>
+    </section>
+
+    <section class="services" id="atendimento">
+      <h2 class="section-title">Atendimento</h2>
+
+      <div class="services-grid">
+        <div class="service">
+          <h3>Atendimento clínico</h3>
+          <p>
+            Psicoterapia para adolescentes e adultos, com atendimentos
+            presenciais em Vitória-ES e também na modalidade online.
+          </p>
+        </div>
+
+        <div class="service">
+          <h3>Atuação com empresas</h3>
+          <p>
+            Palestras, workshops, cursos e consultorias voltados à saúde
+            mental, às relações interpessoais e ao desenvolvimento humano
+            nas organizações.
+          </p>
+        </div>
       </div>
     </section>
 
     <section class="contact" id="contato">
-      <div class="container">
-        <h2 class="section-title">Vamos conversar?</h2>
+      <h2>Vamos conversar?</h2>
 
-        <p>
-          Para informações sobre atendimentos, palestras
-          e outros trabalhos, entre em contato.
-        </p>
+      <p>
+        Entre em contato para saber mais sobre os atendimentos
+        e agendar uma conversa inicial.
+      </p>
 
-        <p>
-          <strong>Instagram:</strong>
-          <a href="https://www.instagram.com/gabrielsagrillo_psi/"
-             target="_blank" rel="noopener">
-            @gabrielsagrillo_psi
-          </a>
-        </p>
+      <a class="button" href="https://wa.me/5527997950282">
+        Fale comigo pelo WhatsApp
+      </a>
 
-        <p>
-          <strong>Localização:</strong>
-          Unique Mall, Jardim Camburi, Vitória – ES.
-        </p>
+      <div class="address">
+        Atendimento presencial<br>
+        Av. Armando Duarte Rabello, 126<br>
+        Jardim Camburi — Vitória, ES<br><br>
 
-        <a class="button"
-           href="https://wa.me/5527997950282"
-           target="_blank" rel="noopener">
-          Fale comigo pelo WhatsApp
+        Instagram:
+        <a href="https://www.instagram.com/gabrielsagrillo_psi/"
+           target="_blank"
+           style="color: white;">
+          @gabrielsagrillo_psi
         </a>
       </div>
     </section>
+
   </main>
 
   <footer>
-    <p>Gabriel Sagrillo Kirmse | Psicólogo Clínico | CRP 16/7110</p>
+    Gabriel Sagrillo Kirmse | Psicólogo Clínico | CRP 16/7110
   </footer>
+
+  <a class="whatsapp" href="https://wa.me/5527997950282" target="_blank">
+    WhatsApp
+  </a>
 
 </body>
 </html>
