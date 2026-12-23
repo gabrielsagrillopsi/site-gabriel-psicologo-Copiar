@@ -4,8 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Gabriel Sagrillo Kirmse | Psicólogo Clínico em Vitória - ES</title>
-  <meta name="description" content="Gabriel Sagrillo Kirmse, psicólogo clínico em Vitória-ES. Psicoterapia para adolescentes e adultos, presencial e online.">
+  <meta name="description" content="Gabriel Sagrillo Kirmse, psicólogo clínico CRP 16/7110 em Vitória-ES. Psicoterapia para adolescentes e adultos, presencial e online.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,13 +16,13 @@
     :root {
       --azul: #243C52;
       --azul-claro: #526D82;
-      --azul-medio: #344B5D;
-      --azul-escuro: #293F50;
-      --azul-cinza: #3B5263;
+      --azul-medio: #536777;
+      --azul-escuro: #465B6B;
+      --azul-cinza: #657786;
       --areia: #D8C7B5;
       --fundo: #F7F5F1;
       --branco: #FFFFFF;
-      --texto: #E5E8EA;
+      --texto: #F0F1F2;
     }
 
     * {
@@ -57,6 +58,8 @@
       max-width: 1180px;
       margin: 0 auto;
     }
+
+    /* CABEÇALHO */
 
     header {
       background: var(--azul);
@@ -103,6 +106,8 @@
       color: var(--areia);
     }
 
+    /* ABERTURA */
+
     .hero {
       background: var(--azul);
       color: var(--fundo);
@@ -135,12 +140,15 @@
       margin-bottom: 30px;
     }
 
+    /* ELEMENTOS VISUAIS ATRÁS DA FOTO */
+
     .hero-image {
       display: flex;
       justify-content: flex-end;
       align-items: center;
       position: relative;
       isolation: isolate;
+      padding: 12px 5px;
     }
 
     .hero-image::before {
@@ -148,12 +156,25 @@
       position: absolute;
       width: 76%;
       height: 82%;
-      right: 4%;
+      right: 5%;
       top: 9%;
-      background: var(--azul-claro);
-      opacity: 0.65;
+      background: #536D80;
+      opacity: .75;
       border-radius: 58% 42% 55% 45% / 45% 55% 45% 55%;
       transform: rotate(-8deg);
+      z-index: -2;
+    }
+
+    .hero-image::after {
+      content: "";
+      position: absolute;
+      width: 68%;
+      height: 72%;
+      right: 13%;
+      top: 16%;
+      border: 1px solid var(--areia);
+      border-radius: 46% 54% 48% 52% / 54% 43% 57% 46%;
+      transform: rotate(9deg);
       z-index: -1;
     }
 
@@ -164,6 +185,7 @@
       height: 340px;
       object-fit: contain;
       position: relative;
+      z-index: 1;
     }
 
     .button {
@@ -182,6 +204,8 @@
       background: var(--branco);
     }
 
+    /* SEÇÕES */
+
     section {
       padding: 85px 0;
     }
@@ -198,6 +222,8 @@
       font-weight: 300;
       color: var(--texto);
     }
+
+    /* SOBRE MIM */
 
     .about {
       background: var(--azul-medio);
@@ -216,6 +242,13 @@
 
     .about-text p {
       margin-bottom: 18px;
+    }
+
+    .professional-crp {
+      color: var(--areia);
+      font-size: 11px;
+      letter-spacing: .5px;
+      margin-top: 18px;
     }
 
     .about-image {
@@ -253,6 +286,8 @@
       color: var(--texto);
     }
 
+    /* PSICOTERAPIA */
+
     .psychotherapy {
       background: var(--azul-escuro);
     }
@@ -263,7 +298,10 @@
 
     .psychotherapy p {
       max-width: 800px;
+      margin-bottom: 18px;
     }
+
+    /* ATUAÇÃO */
 
     .services {
       background: var(--azul-cinza);
@@ -292,6 +330,32 @@
       font-weight: 300;
       color: var(--texto);
     }
+
+    /* PRIMEIRO PASSO */
+
+    .first-step {
+      background: var(--azul-medio);
+    }
+
+    .first-step-content {
+      max-width: 800px;
+    }
+
+    .first-step p {
+      font-size: 14px;
+      line-height: 2;
+      font-weight: 300;
+      color: var(--texto);
+      margin-bottom: 18px;
+    }
+
+    .first-step .highlight {
+      color: var(--areia);
+      font-weight: 500;
+      margin-top: 22px;
+    }
+
+    /* CONTATO */
 
     .contact {
       background: var(--azul);
@@ -324,6 +388,8 @@
       text-decoration: underline;
     }
 
+    /* RODAPÉ */
+
     footer {
       background: #1B3042;
       color: var(--areia);
@@ -332,6 +398,8 @@
       font-size: 10px;
       letter-spacing: .5px;
     }
+
+    /* WHATSAPP */
 
     .whatsapp-float {
       position: fixed;
@@ -355,7 +423,10 @@
       transform: scale(1.08);
     }
 
+    /* CELULAR */
+
     @media(max-width: 768px) {
+
       .container {
         width: 88%;
       }
@@ -416,6 +487,13 @@
         top: 12%;
       }
 
+      .hero-image::after {
+        width: 70%;
+        height: 68%;
+        right: 13%;
+        top: 17%;
+      }
+
       .hero-image img {
         max-width: 100%;
         height: auto;
@@ -462,6 +540,7 @@
     }
 
     @media(max-width: 380px) {
+
       .brand {
         font-size: 20px;
       }
@@ -474,6 +553,7 @@
         gap: 11px;
       }
     }
+
   </style>
 </head>
 
@@ -481,6 +561,7 @@
 
   <header>
     <div class="container header-content">
+
       <div class="brand-frame">
         <a href="#inicio" class="brand">Gabriel Sagrillo Kirmse</a>
       </div>
@@ -491,6 +572,7 @@
         <a href="#atuacao">Atuação</a>
         <a href="#contato">Contato</a>
       </nav>
+
     </div>
   </header>
 
@@ -500,6 +582,7 @@
       <div class="container hero-content">
 
         <div class="hero-text">
+
           <h1>Um espaço para compreender a si mesmo.</h1>
 
           <p>
@@ -514,6 +597,7 @@
              rel="noopener noreferrer">
             Entre em contato
           </a>
+
         </div>
 
         <div class="hero-image">
@@ -527,9 +611,11 @@
       <div class="container about-content">
 
         <div class="about-text">
+
           <h2 class="section-title">Sobre mim</h2>
 
           <div class="section-text">
+
             <p>
               Sou Gabriel Sagrillo Kirmse, psicólogo clínico,
               especialista em Psicologia Analítica e Psicossomática.
@@ -546,7 +632,16 @@
               a singularidade de cada pessoa e a relação entre sua história,
               seus conflitos e seus modos de existir.
             </p>
+
+            <p>
+              Acredito que o processo terapêutico se constrói a partir do encontro,
+              da escuta e da possibilidade de olhar para si mesmo de novas maneiras.
+            </p>
+
           </div>
+
+          <p class="professional-crp">Psicólogo Clínico | CRP 16/7110</p>
+
         </div>
 
         <div class="about-image">
@@ -554,6 +649,7 @@
         </div>
 
         <div class="formation">
+
           <h3>Formação</h3>
 
           <ul>
@@ -562,6 +658,7 @@
             <li>Psicossomática — Instituto Junguiano de Ensino e Pesquisa (IJEP)</li>
             <li>Ansiedade e Depressão — Hospital Israelita Albert Einstein</li>
           </ul>
+
         </div>
 
       </div>
@@ -577,6 +674,17 @@
           O processo terapêutico oferece a possibilidade de olhar para aquilo que causa
           sofrimento, compreender padrões e conflitos e ampliar a percepção sobre si
           mesmo e sobre suas relações.
+        </p>
+
+        <p class="section-text">
+          Nem sempre é fácil identificar o que está acontecendo ou encontrar palavras
+          para expressar aquilo que sentimos. Não é necessário chegar à terapia com
+          respostas prontas ou saber exatamente por onde começar.
+        </p>
+
+        <p class="section-text">
+          A psicoterapia é um espaço construído ao longo dos encontros, respeitando
+          o tempo, a história e a singularidade de cada pessoa.
         </p>
 
       </div>
@@ -604,6 +712,25 @@
           </div>
 
         </div>
+
+      </div>
+    </section>
+
+    <section class="first-step" id="primeiro-passo">
+      <div class="container first-step-content">
+
+        <h2 class="section-title">O primeiro passo</h2>
+
+        <p>
+          Começar uma psicoterapia pode despertar dúvidas, expectativas e até certa
+          insegurança. O primeiro contato é uma oportunidade para conversarmos,
+          conhecer sua demanda e esclarecer como funciona o acompanhamento psicológico.
+        </p>
+
+        <p class="highlight">
+          Você não precisa ter tudo organizado para começar.
+        </p>
+
       </div>
     </section>
 
@@ -643,6 +770,7 @@
           </p>
 
         </div>
+
       </div>
     </section>
 
