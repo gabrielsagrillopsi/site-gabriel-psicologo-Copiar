@@ -84,14 +84,16 @@
       padding: 58px 9%;
     }
 
+    /* APRESENTAÇÃO INICIAL */
+
     .hero {
-      min-height: 490px;
+      min-height: 455px;
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 1fr 1fr;
       align-items: center;
-      gap: 42px;
-      padding-top: 35px;
-      padding-bottom: 42px;
+      gap: 35px;
+      padding-top: 30px;
+      padding-bottom: 40px;
     }
 
     .hero-text {
@@ -110,6 +112,7 @@
     }
 
     .hero-image {
+      width: 100%;
       display: flex;
       justify-content: flex-end;
       align-items: center;
@@ -117,12 +120,14 @@
 
     .hero-image img {
       width: 100%;
-      max-width: 440px;
-      max-height: 340px;
-      height: auto;
+      max-width: 490px;
+      height: 340px;
       object-fit: contain;
+      object-position: center;
       display: block;
-      border-radius: 3px;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
     }
 
     .button {
@@ -140,6 +145,8 @@
     .button:hover {
       background: var(--azul-claro);
     }
+
+    /* SOBRE MIM */
 
     .about {
       background: var(--branco);
@@ -174,8 +181,17 @@
       padding-top: 17px;
       border-top: 1px solid #E5DED6;
       font-size: 12px;
-      line-height: 1.9;
+      line-height: 2;
     }
+
+    .formation strong {
+      display: block;
+      color: var(--azul);
+      margin-bottom: 5px;
+      font-size: 13px;
+    }
+
+    /* PSICOTERAPIA */
 
     .therapy {
       text-align: center;
@@ -189,6 +205,8 @@
       font-size: 13px;
       line-height: 2;
     }
+
+    /* ATENDIMENTO */
 
     .services {
       background: #EDEAE4;
@@ -218,6 +236,8 @@
       font-size: 12px;
       line-height: 1.9;
     }
+
+    /* CONTATO */
 
     .contact {
       text-align: center;
@@ -274,6 +294,8 @@
       box-shadow: 0 3px 12px rgba(0,0,0,0.15);
     }
 
+    /* RESPONSIVIDADE */
+
     @media (max-width: 760px) {
       header {
         flex-direction: column;
@@ -297,7 +319,7 @@
 
       .hero {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 22px;
         padding-top: 25px;
         text-align: center;
       }
@@ -316,6 +338,7 @@
 
       .hero-image img {
         max-width: 100%;
+        height: auto;
         max-height: 300px;
       }
 
@@ -407,10 +430,11 @@
         </p>
 
         <div class="formation">
-          <strong>Formação</strong><br>
+          <strong>Formação</strong>
           Psicologia — Universidade Vila Velha (UVV)<br>
-          Especialização em Psicologia Analítica<br>
-          Especialização em Psicossomática
+          Psicologia Analítica — Centro de Psicologia Analítica do Espírito Santo (CEPAES)<br>
+          Psicossomática — Instituto Junguiano de Ensino e Pesquisa (IJEP)<br>
+          Ansiedade e Depressão — Hospital Israelita Albert Einstein
         </div>
       </div>
     </section>
