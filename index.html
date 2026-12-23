@@ -43,9 +43,10 @@
     h1, h2, h3 {
       font-family: 'Cormorant Garamond', serif;
       font-weight: 500;
-      color: var(--azul);
       line-height: 1.15;
     }
+
+    /* CABEÇALHO */
 
     header {
       width: 100%;
@@ -53,13 +54,13 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: var(--fundo);
+      background: var(--azul);
     }
 
     .logo {
       font-family: 'Cormorant Garamond', serif;
       font-size: 25px;
-      color: var(--azul);
+      color: var(--fundo);
       text-decoration: none;
     }
 
@@ -69,7 +70,7 @@
     }
 
     nav a {
-      color: var(--azul);
+      color: var(--fundo);
       text-decoration: none;
       font-size: 11px;
       letter-spacing: 1px;
@@ -77,23 +78,25 @@
     }
 
     nav a:hover {
-      color: var(--azul-claro);
+      color: var(--areia);
     }
 
     section {
       padding: 58px 9%;
     }
 
-    /* APRESENTAÇÃO INICIAL */
+    /* ABERTURA AZUL */
 
     .hero {
+      background: var(--azul);
+      color: var(--fundo);
       min-height: 455px;
       display: grid;
       grid-template-columns: 1fr 1fr;
       align-items: center;
       gap: 35px;
       padding-top: 30px;
-      padding-bottom: 40px;
+      padding-bottom: 55px;
     }
 
     .hero-text {
@@ -101,11 +104,13 @@
     }
 
     .hero h1 {
+      color: var(--fundo);
       font-size: clamp(43px, 5vw, 62px);
       margin-bottom: 17px;
     }
 
     .hero p {
+      color: var(--areia);
       font-size: 14px;
       line-height: 1.9;
       margin-bottom: 25px;
@@ -132,8 +137,8 @@
 
     .button {
       display: inline-block;
-      background: var(--azul);
-      color: var(--branco);
+      background: var(--areia);
+      color: var(--azul);
       text-decoration: none;
       padding: 12px 25px;
       font-size: 11px;
@@ -143,7 +148,7 @@
     }
 
     .button:hover {
-      background: var(--azul-claro);
+      background: var(--branco);
     }
 
     /* SOBRE MIM */
@@ -166,6 +171,7 @@
 
     .about-content h2,
     .section-title {
+      color: var(--azul);
       font-size: 43px;
       margin-bottom: 19px;
     }
@@ -194,8 +200,9 @@
     /* PSICOTERAPIA */
 
     .therapy {
+      background: var(--fundo);
       text-align: center;
-      max-width: 950px;
+      max-width: 100%;
       margin: 0 auto;
     }
 
@@ -228,6 +235,7 @@
     }
 
     .service h3 {
+      color: var(--azul);
       font-size: 27px;
       margin-bottom: 10px;
     }
@@ -280,6 +288,8 @@
       letter-spacing: 0.5px;
     }
 
+    /* BOTÃO WHATSAPP */
+
     .whatsapp {
       position: fixed;
       right: 23px;
@@ -294,7 +304,7 @@
       box-shadow: 0 3px 12px rgba(0,0,0,0.15);
     }
 
-    /* RESPONSIVIDADE */
+    /* CELULARES */
 
     @media (max-width: 760px) {
       header {
@@ -321,6 +331,7 @@
         grid-template-columns: 1fr;
         gap: 22px;
         padding-top: 25px;
+        padding-bottom: 40px;
         text-align: center;
       }
 
