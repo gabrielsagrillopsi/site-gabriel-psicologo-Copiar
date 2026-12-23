@@ -193,10 +193,23 @@
     }
 
     .about-content {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      align-items: center;
-      gap: 70px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      max-width: 850px;
+    }
+
+    .about-text {
+      width: 100%;
+    }
+
+    .about-text p {
+      margin-bottom: 18px;
+    }
+
+    .about-image {
+      width: 100%;
+      margin: 25px 0 35px;
     }
 
     .about-image img {
@@ -207,12 +220,9 @@
       object-fit: cover;
     }
 
-    .about-text p {
-      margin-bottom: 18px;
-    }
-
     .formation {
-      margin-top: 30px;
+      width: 100%;
+      margin-top: 0;
     }
 
     .formation h3 {
@@ -229,15 +239,6 @@
       font-size: 12px;
       line-height: 1.9;
       margin-bottom: 11px;
-      padding-left: 17px;
-      position: relative;
-    }
-
-    .formation li::before {
-      content: "—";
-      color: var(--azul-claro);
-      position: absolute;
-      left: 0;
     }
 
     /* PSICOTERAPIA */
@@ -264,7 +265,6 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 65px;
-      margin-top: 35px;
     }
 
     .service-item {
@@ -423,19 +423,12 @@
         font-size: 37px;
       }
 
-      /* SOBRE MIM: TEXTO PRIMEIRO, FOTO DEPOIS */
-
       .about-content {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-
-      .about-text {
-        order: 1;
+        width: 88%;
       }
 
       .about-image {
-        order: 2;
+        margin: 20px 0 30px;
       }
 
       .about-image img {
@@ -445,7 +438,7 @@
       }
 
       .formation {
-        margin-top: 25px;
+        margin-top: 0;
       }
 
       .services-grid {
@@ -539,12 +532,6 @@
     <section class="about" id="sobre">
       <div class="container about-content">
 
-        <div class="about-image">
-          <img
-            src="gabriel.webp.jpg"
-            alt="Gabriel Sagrillo Kirmse, psicólogo clínico">
-        </div>
-
         <div class="about-text">
 
           <h2 class="section-title">Sobre mim</h2>
@@ -568,29 +555,35 @@
             </p>
           </div>
 
-          <div class="formation">
-            <h3>Formação</h3>
+        </div>
 
-            <ul>
-              <li>
-                Psicologia — Universidade Vila Velha (UVV)
-              </li>
+        <div class="about-image">
+          <img
+            src="gabriel.webp.jpg"
+            alt="Gabriel Sagrillo Kirmse, psicólogo clínico">
+        </div>
 
-              <li>
-                Psicologia Analítica — Centro de Psicologia Analítica
-                do Espírito Santo (CEPAES)
-              </li>
+        <div class="formation">
+          <h3>Formação</h3>
 
-              <li>
-                Psicossomática — Instituto Junguiano de Ensino e Pesquisa (IJEP)
-              </li>
+          <ul>
+            <li>
+              Psicologia — Universidade Vila Velha (UVV)
+            </li>
 
-              <li>
-                Ansiedade e Depressão — Hospital Israelita Albert Einstein
-              </li>
-            </ul>
-          </div>
+            <li>
+              Psicologia Analítica — Centro de Psicologia Analítica
+              do Espírito Santo (CEPAES)
+            </li>
 
+            <li>
+              Psicossomática — Instituto Junguiano de Ensino e Pesquisa (IJEP)
+            </li>
+
+            <li>
+              Ansiedade e Depressão — Hospital Israelita Albert Einstein
+            </li>
+          </ul>
         </div>
 
       </div>
@@ -617,8 +610,6 @@
 
     <section class="services" id="atuacao">
       <div class="container">
-
-        <h2 class="section-title">Áreas de atuação</h2>
 
         <div class="services-grid">
 
