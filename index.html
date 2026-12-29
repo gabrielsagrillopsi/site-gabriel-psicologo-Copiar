@@ -151,7 +151,7 @@
       margin-bottom: 30px;
     }
 
-    /* ELEMENTO BOTÂNICO INTEGRADO À FOTO */
+    /* ELEMENTO GRÁFICO ATRÁS DA FOTO */
 
     .hero-image {
       display: flex;
@@ -165,30 +165,40 @@
     .hero-image::before {
       content: "";
       position: absolute;
-      width: 108%;
-      height: 108%;
-      right: -5%;
-      bottom: -7%;
-      background-repeat: no-repeat;
-      background-position: left bottom;
-      background-size: contain;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 430' fill='none'%3E%3Cg stroke='%23A9B99F' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.82'%3E%3Cpath d='M34 402 C83 349 102 300 143 252 C182 206 215 171 258 132 C300 94 345 64 399 34'/%3E%3Cpath d='M120 285 C92 260 68 237 53 205'/%3E%3Cpath d='M159 235 C190 239 216 232 239 212'/%3E%3Cpath d='M215 176 C190 148 180 120 184 91'/%3E%3Cpath d='M269 124 C302 132 328 124 350 103'/%3E%3Cpath d='M326 84 C327 57 342 37 367 22'/%3E%3Cpath d='M84 345 C58 341 39 328 25 306'/%3E%3C/g%3E%3Cg fill='%23A9B99F' fill-opacity='.22' stroke='%23A9B99F' stroke-width='1.7' stroke-linejoin='round' opacity='.9'%3E%3Cpath d='M54 205 C38 170 42 143 66 124 C91 157 88 184 54 205Z'/%3E%3Cpath d='M53 205 C58 174 62 151 66 124'/%3E%3Cpath d='M239 212 C264 178 290 170 318 182 C301 215 274 226 239 212Z'/%3E%3Cpath d='M239 212 C268 198 291 189 318 182'/%3E%3Cpath d='M184 91 C156 66 151 39 168 15 C198 39 205 65 184 91Z'/%3E%3Cpath d='M184 91 C177 62 172 39 168 15'/%3E%3Cpath d='M350 103 C379 75 407 72 432 89 C409 118 381 125 350 103Z'/%3E%3Cpath d='M350 103 C379 96 405 91 432 89'/%3E%3Cpath d='M367 22 C370 0 389 -12 414 -10 C408 17 391 29 367 22Z'/%3E%3Cpath d='M367 22 C386 9 400 -1 414 -10'/%3E%3Cpath d='M25 306 C1 283 -3 258 12 236 C40 258 45 282 25 306Z'/%3E%3Cpath d='M25 306 C18 279 15 257 12 236'/%3E%3C/g%3E%3C/svg%3E");
-      z-index: -1;
-      pointer-events: none;
+      width: 94%;
+      height: 96%;
+      right: 1%;
+      top: 2%;
+      background: #6B8293;
+      opacity: .95;
+      border-radius: 58% 42% 55% 45% / 45% 55% 45% 55%;
+      transform: rotate(-8deg);
+      z-index: -2;
     }
 
     .hero-image::after {
-      content: none;
+      content: "";
+      position: absolute;
+      width: 86%;
+      height: 86%;
+      right: 5%;
+      top: 7%;
+      border: 1px solid var(--areia);
+      border-radius: 46% 54% 48% 52% / 54% 43% 57% 46%;
+      transform: rotate(9deg);
+      z-index: -1;
     }
 
     .hero-image img {
       display: block;
       width: 100%;
-      max-width: 490px;
-      height: 340px;
+      max-width: 520px;
+      height: auto;
+      max-height: 330px;
       object-fit: contain;
       position: relative;
       z-index: 1;
+      border-radius: 3px;
     }
 
     .button {
@@ -247,13 +257,6 @@
       margin-bottom: 18px;
     }
 
-    .professional-crp {
-      color: var(--areia);
-      font-size: 11px;
-      letter-spacing: .5px;
-      margin-top: 18px;
-    }
-
     .about-image {
       width: 100%;
       margin: 25px 0 35px;
@@ -304,6 +307,53 @@
       margin-bottom: 18px;
     }
 
+    /* RAMO BOTÂNICO COM NERVURAS */
+
+    .branch-divider {
+      width: 150px;
+      margin: 35px auto 30px;
+      opacity: .95;
+    }
+
+    .branch-divider svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* PSICOLOGIA ANALÍTICA */
+
+    .psychotherapy h3 {
+      color: var(--areia);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      font-weight: 500;
+      margin: 0 0 12px;
+    }
+
+    .individuation-quote {
+      margin-top: 30px;
+      padding: 22px 26px;
+      border-left: 2px solid var(--areia);
+      background: rgba(27, 48, 66, .22);
+      max-width: 760px;
+    }
+
+    .individuation-quote blockquote {
+      color: var(--fundo);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(23px, 3vw, 29px);
+      line-height: 1.4;
+      font-style: italic;
+    }
+
+    .individuation-quote p {
+      color: var(--areia);
+      font-size: 10px;
+      letter-spacing: .6px;
+      margin-top: 10px;
+    }
+
     /* ATUAÇÃO */
 
     .services {
@@ -332,30 +382,6 @@
       line-height: 2;
       font-weight: 300;
       color: var(--texto);
-    }
-
-    /* PRIMEIRO PASSO */
-
-    .first-step {
-      background: var(--azul-medio);
-    }
-
-    .first-step-content {
-      max-width: 800px;
-    }
-
-    .first-step p {
-      font-size: 14px;
-      line-height: 2;
-      font-weight: 300;
-      color: var(--texto);
-      margin-bottom: 18px;
-    }
-
-    .first-step .highlight {
-      color: var(--areia);
-      font-weight: 500;
-      margin-top: 22px;
     }
 
     /* CONTATO */
@@ -417,13 +443,18 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 25px;
       box-shadow: 0 4px 15px rgba(0,0,0,.18);
       transition: transform .3s;
     }
 
     .whatsapp-float:hover {
       transform: scale(1.08);
+    }
+
+    .whatsapp-float svg {
+      display: block;
+      width: 31px;
+      height: 31px;
     }
 
     /* CELULAR */
@@ -484,10 +515,17 @@
       }
 
       .hero-image::before {
-        width: 108%;
-        height: 108%;
-        right: -5%;
-        bottom: -7%;
+        width: 94%;
+        height: 90%;
+        right: 2%;
+        top: 5%;
+      }
+
+      .hero-image::after {
+        width: 84%;
+        height: 82%;
+        right: 7%;
+        top: 9%;
       }
 
       .hero-image img {
@@ -522,6 +560,11 @@
         margin-top: 0;
       }
 
+      .branch-divider {
+        width: 135px;
+        margin: 30px auto 25px;
+      }
+
       .services-grid {
         grid-template-columns: 1fr;
         gap: 40px;
@@ -532,6 +575,11 @@
         height: 52px;
         right: 18px;
         bottom: 18px;
+      }
+
+      .whatsapp-float svg {
+        width: 29px;
+        height: 29px;
       }
     }
 
@@ -575,17 +623,19 @@
 
   <main>
 
+    <!-- ABERTURA -->
+
     <section class="hero" id="inicio">
       <div class="container hero-content">
 
         <div class="hero-text">
 
-          <h1>Um espaço para compreender a si mesmo.</h1>
+          <h1>Cuidar da saúde mental é investir em você.</h1>
 
           <p>
-            A psicoterapia é um espaço de escuta, reflexão e autoconhecimento.
-            Um caminho para compreender suas experiências, reconhecer conflitos
-            e ampliar as possibilidades de se relacionar consigo mesmo e com o mundo.
+            Entre as exigências do cotidiano, nem sempre encontramos espaço para olhar
+            para nós mesmos. Reconhecer esse momento pode ser o início de novas
+            possibilidades e de uma relação mais consciente com a própria vida.
           </p>
 
           <a class="button"
@@ -604,6 +654,8 @@
       </div>
     </section>
 
+    <!-- SOBRE MIM -->
+
     <section class="about" id="sobre">
       <div class="container about-content">
 
@@ -614,30 +666,19 @@
           <div class="section-text">
 
             <p>
-              Sou Gabriel Sagrillo Kirmse, psicólogo clínico,
-              especialista em Psicologia Analítica e Psicossomática.
+              Sou Gabriel Sagrillo Kirmse, psicólogo clínico, especialista em
+              Psicologia Analítica e Psicossomática. Meu trabalho valoriza a
+              singularidade e considera a relação entre emoções, história de vida,
+              corpo e relações.
             </p>
 
             <p>
-              Minha formação reúne diferentes perspectivas sobre a experiência
-              humana, permitindo compreender o indivíduo em sua complexidade,
-              considerando aspectos emocionais, psíquicos, relacionais e corporais.
-            </p>
-
-            <p>
-              Minha atuação é fundamentada em uma perspectiva que valoriza
-              a singularidade de cada pessoa e a relação entre sua história,
-              seus conflitos e seus modos de existir.
-            </p>
-
-            <p>
-              Acredito que o processo terapêutico se constrói a partir do encontro,
-              da escuta e da possibilidade de olhar para si mesmo de novas maneiras.
+              Acredito na psicoterapia como um espaço de escuta e reflexão,
+              que permite ampliar a compreensão sobre si mesmo e construir
+              novas possibilidades para a vida.
             </p>
 
           </div>
-
-          <p class="professional-crp">Psicólogo Clínico | CRP 16/7110</p>
 
         </div>
 
@@ -661,31 +702,108 @@
       </div>
     </section>
 
+    <!-- PSICOTERAPIA -->
+
     <section class="psychotherapy" id="psicoterapia">
       <div class="container psychotherapy-content">
 
         <h2 class="section-title">Psicoterapia</h2>
 
         <p class="section-text">
-          Cada pessoa chega à terapia com uma história, questões e experiências próprias.
-          O processo terapêutico oferece a possibilidade de olhar para aquilo que causa
-          sofrimento, compreender padrões e conflitos e ampliar a percepção sobre si
-          mesmo e sobre suas relações.
+          O início de um processo terapêutico pode surgir de diferentes
+          questões: momentos de sofrimento, conflitos, mudanças ou mesmo
+          do desejo de compreender melhor a própria vida. A terapia oferece
+          um espaço para olhar com mais atenção para essas experiências,
+          reconhecer padrões e ampliar a percepção sobre si e sobre as relações.
         </p>
 
         <p class="section-text">
-          Nem sempre é fácil identificar o que está acontecendo ou encontrar palavras
-          para expressar aquilo que sentimos. Não é necessário chegar à terapia com
-          respostas prontas ou saber exatamente por onde começar.
+          Nem sempre é fácil identificar o que está acontecendo ou encontrar
+          palavras para expressar aquilo que sentimos. Não é necessário chegar
+          à terapia com respostas prontas ou saber exatamente por onde começar.
         </p>
 
         <p class="section-text">
-          A psicoterapia é um espaço construído ao longo dos encontros, respeitando
-          o tempo, a história e a singularidade de cada pessoa.
+          Ao longo dos encontros, o trabalho terapêutico é construído com
+          respeito ao tempo, à história e às necessidades que surgem durante
+          o processo.
         </p>
+
+        <!-- RAMO BOTÂNICO COM NERVURAS -->
+
+        <div class="branch-divider" aria-hidden="true">
+
+          <svg viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg">
+
+            <g fill="none"
+               stroke="#D8C7B5"
+               stroke-width="1.4"
+               stroke-linecap="round"
+               stroke-linejoin="round">
+
+              <path d="M35 100 C57 81 77 58 105 12"/>
+
+              <path d="M53 82 C34 77 27 65 31 55 C47 56 56 68 53 82Z"/>
+
+              <path d="M69 64 C51 57 49 44 55 35 C70 40 76 51 69 64Z"/>
+
+              <path d="M85 43 C73 32 78 20 88 14 C99 25 97 36 85 43Z"/>
+
+              <path d="M77 53 C96 51 105 40 102 29 C86 30 78 40 77 53Z"/>
+
+            </g>
+
+            <g fill="none"
+               stroke="#D8C7B5"
+               stroke-width=".7"
+               stroke-linecap="round"
+               opacity=".85">
+
+              <path d="M53 82 Q42 69 31 55"/>
+              <path d="M46 73 L34 70"/>
+              <path d="M41 67 L34 61"/>
+
+              <path d="M69 64 Q61 49 55 35"/>
+              <path d="M64 55 L53 51"/>
+              <path d="M61 48 L54 43"/>
+
+              <path d="M85 43 Q86 27 88 14"/>
+              <path d="M85 33 L79 27"/>
+              <path d="M87 27 L94 23"/>
+
+              <path d="M77 53 Q91 42 102 29"/>
+              <path d="M87 45 L84 36"/>
+              <path d="M94 38 L94 31"/>
+
+            </g>
+
+          </svg>
+
+        </div>
+
+        <!-- PSICOLOGIA ANALÍTICA -->
+
+        <h3>Psicologia Analítica</h3>
+
+        <p class="section-text">
+          A Psicologia Analítica, desenvolvida por Carl Gustav Jung, compreende
+          a vida psíquica para além daquilo de que temos consciência. Essa
+          abordagem considera a importância da história pessoal, dos sonhos,
+          dos símbolos e dos conflitos internos no processo de autoconhecimento.
+          O objetivo é favorecer uma relação mais consciente consigo mesmo,
+          reconhecendo aspectos da própria personalidade e ampliando as
+          possibilidades de desenvolvimento.
+        </p>
+
+        <div class="individuation-quote">
+          <blockquote>“A individuação significa tornar-se si mesmo.”</blockquote>
+          <p>Carl Gustav Jung — <em>Dois escritos sobre psicologia analítica</em>, Obras completas, vol. 7, §266. Tradução livre.</p>
+        </div>
 
       </div>
     </section>
+
+    <!-- ATUAÇÃO -->
 
     <section class="services" id="atuacao">
       <div class="container">
@@ -713,23 +831,7 @@
       </div>
     </section>
 
-    <section class="first-step" id="primeiro-passo">
-      <div class="container first-step-content">
-
-        <h2 class="section-title">O primeiro passo</h2>
-
-        <p>
-          Começar uma psicoterapia pode despertar dúvidas, expectativas e até certa
-          insegurança. O primeiro contato é uma oportunidade para conversarmos,
-          conhecer sua demanda e esclarecer como funciona o acompanhamento psicológico.
-        </p>
-
-        <p class="highlight">
-          Você não precisa ter tudo organizado para começar.
-        </p>
-
-      </div>
-    </section>
+    <!-- CONTATO -->
 
     <section class="contact" id="contato">
       <div class="container contact-content">
@@ -773,16 +875,24 @@
 
   </main>
 
+  <!-- RODAPÉ -->
+
   <footer>
     Gabriel Sagrillo Kirmse | Psicólogo Clínico | CRP 16/7110
   </footer>
+
+  <!-- BOTÃO WHATSAPP COM ÍCONE SVG -->
 
   <a class="whatsapp-float"
      href="https://wa.me/5527997950282?text=Ol%C3%A1%2C%20Gabriel!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20e%20a%20possibilidade%20de%20agendar%20uma%20primeira%20conversa."
      target="_blank"
      rel="noopener noreferrer"
      aria-label="Entre em contato pelo WhatsApp">
-    ☎
+
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="white">
+      <path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.8 12.8 0 1 0 16 3.2Zm0 23.3c-2 0-4-.5-5.7-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.4 10.4 0 1 1 16 26.5Zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.8.3 1.4.5 1.8.6.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.2-.3-.3-.6-.4Z"/>
+    </svg>
+
   </a>
 
 </body>
