@@ -151,7 +151,7 @@
       margin-bottom: 30px;
     }
 
-    /* ELEMENTOS BOTÂNICOS ATRÁS DA FOTO */
+    /* ELEMENTO BOTÂNICO INTEGRADO À FOTO */
 
     .hero-image {
       display: flex;
@@ -162,41 +162,23 @@
       padding: 12px 5px;
     }
 
-    .botanical-sprig {
+    .hero-image::before {
+      content: "";
       position: absolute;
-      width: 37%;
-      height: auto;
-      overflow: visible;
-      z-index: 0;
+      width: 108%;
+      height: 108%;
+      right: -5%;
+      bottom: -7%;
+      background-repeat: no-repeat;
+      background-position: left bottom;
+      background-size: contain;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 430' fill='none'%3E%3Cg stroke='%23A9B99F' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.82'%3E%3Cpath d='M34 402 C83 349 102 300 143 252 C182 206 215 171 258 132 C300 94 345 64 399 34'/%3E%3Cpath d='M120 285 C92 260 68 237 53 205'/%3E%3Cpath d='M159 235 C190 239 216 232 239 212'/%3E%3Cpath d='M215 176 C190 148 180 120 184 91'/%3E%3Cpath d='M269 124 C302 132 328 124 350 103'/%3E%3Cpath d='M326 84 C327 57 342 37 367 22'/%3E%3Cpath d='M84 345 C58 341 39 328 25 306'/%3E%3C/g%3E%3Cg fill='%23A9B99F' fill-opacity='.22' stroke='%23A9B99F' stroke-width='1.7' stroke-linejoin='round' opacity='.9'%3E%3Cpath d='M54 205 C38 170 42 143 66 124 C91 157 88 184 54 205Z'/%3E%3Cpath d='M53 205 C58 174 62 151 66 124'/%3E%3Cpath d='M239 212 C264 178 290 170 318 182 C301 215 274 226 239 212Z'/%3E%3Cpath d='M239 212 C268 198 291 189 318 182'/%3E%3Cpath d='M184 91 C156 66 151 39 168 15 C198 39 205 65 184 91Z'/%3E%3Cpath d='M184 91 C177 62 172 39 168 15'/%3E%3Cpath d='M350 103 C379 75 407 72 432 89 C409 118 381 125 350 103Z'/%3E%3Cpath d='M350 103 C379 96 405 91 432 89'/%3E%3Cpath d='M367 22 C370 0 389 -12 414 -10 C408 17 391 29 367 22Z'/%3E%3Cpath d='M367 22 C386 9 400 -1 414 -10'/%3E%3Cpath d='M25 306 C1 283 -3 258 12 236 C40 258 45 282 25 306Z'/%3E%3Cpath d='M25 306 C18 279 15 257 12 236'/%3E%3C/g%3E%3C/svg%3E");
+      z-index: -1;
       pointer-events: none;
     }
 
-    .botanical-sprig path {
-      fill: none;
-      stroke: #A9B99F;
-      stroke-width: 2.1;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .botanical-sprig .leaf {
-      fill: #A9B99F;
-      fill-opacity: .13;
-      stroke: #A9B99F;
-      stroke-width: 1.7;
-    }
-
-    .sprig-left {
-      left: -2%;
-      bottom: 0;
-      transform: rotate(-12deg);
-    }
-
-    .sprig-right {
-      right: -1%;
-      top: -3%;
-      width: 33%;
-      transform: scaleX(-1) rotate(-8deg);
+    .hero-image::after {
+      content: none;
     }
 
     .hero-image img {
@@ -501,16 +483,11 @@
         justify-content: center;
       }
 
-      .sprig-left {
-        left: 0;
-        bottom: -2%;
-        width: 31%;
-      }
-
-      .sprig-right {
-        right: 0;
-        top: -2%;
-        width: 29%;
+      .hero-image::before {
+        width: 108%;
+        height: 108%;
+        right: -5%;
+        bottom: -7%;
       }
 
       .hero-image img {
@@ -621,29 +598,7 @@
         </div>
 
         <div class="hero-image">
-
-          <svg class="botanical-sprig sprig-left" viewBox="0 0 180 260" aria-hidden="true">
-            <path d="M18 248 C42 210 48 178 69 145 C91 111 111 78 145 18" />
-            <path class="leaf" d="M48 191 C18 187 8 165 12 143 C35 145 54 161 48 191Z" />
-            <path class="leaf" d="M60 165 C82 159 99 141 96 119 C74 123 59 140 60 165Z" />
-            <path class="leaf" d="M82 128 C53 122 42 101 49 80 C72 86 87 104 82 128Z" />
-            <path class="leaf" d="M101 96 C124 91 139 73 136 51 C114 55 99 73 101 96Z" />
-            <path class="leaf" d="M122 61 C101 51 98 31 109 14 C128 25 136 43 122 61Z" />
-            <path class="leaf" d="M33 218 C12 215 1 199 4 181 C23 183 38 198 33 218Z" />
-          </svg>
-
-          <svg class="botanical-sprig sprig-right" viewBox="0 0 180 260" aria-hidden="true">
-            <path d="M18 248 C42 210 48 178 69 145 C91 111 111 78 145 18" />
-            <path class="leaf" d="M48 191 C18 187 8 165 12 143 C35 145 54 161 48 191Z" />
-            <path class="leaf" d="M60 165 C82 159 99 141 96 119 C74 123 59 140 60 165Z" />
-            <path class="leaf" d="M82 128 C53 122 42 101 49 80 C72 86 87 104 82 128Z" />
-            <path class="leaf" d="M101 96 C124 91 139 73 136 51 C114 55 99 73 101 96Z" />
-            <path class="leaf" d="M122 61 C101 51 98 31 109 14 C128 25 136 43 122 61Z" />
-            <path class="leaf" d="M33 218 C12 215 1 199 4 181 C23 183 38 198 33 218Z" />
-          </svg>
-
           <img src="consultorio.webp.png" alt="Ambiente do consultório de psicologia">
-
         </div>
 
       </div>
