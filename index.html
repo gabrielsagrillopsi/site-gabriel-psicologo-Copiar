@@ -15,7 +15,6 @@
   <style>
     :root {
       --azul: #243C52;
-      --azul-claro: #526D82;
       --azul-medio: #536777;
       --azul-escuro: #465B6B;
       --azul-cinza: #657786;
@@ -91,7 +90,6 @@
     .brand-subtitle {
       display: block;
       color: var(--areia);
-      font-family: 'Montserrat', sans-serif;
       font-size: 9px;
       letter-spacing: 1.5px;
       text-align: center;
@@ -131,10 +129,6 @@
       align-items: center;
       gap: 45px;
       min-height: 400px;
-    }
-
-    .hero-text {
-      padding: 20px 0;
     }
 
     .hero h1 {
@@ -190,13 +184,11 @@
     .hero-image img {
       display: block;
       width: 100%;
-      max-width: 520px;
-      height: auto;
-      max-height: 330px;
+      max-width: 490px;
+      height: 340px;
       object-fit: contain;
       position: relative;
       z-index: 1;
-      border-radius: 3px;
     }
 
     .button {
@@ -270,7 +262,6 @@
 
     .formation {
       width: 100%;
-      margin-top: 0;
     }
 
     .formation h3 {
@@ -297,31 +288,37 @@
     }
 
     .psychotherapy-content {
-      max-width: 850px;
+      max-width: 1000px;
+    }
+
+    .psychotherapy-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 55px;
     }
 
     .psychotherapy p {
-      max-width: 800px;
       margin-bottom: 18px;
-    }
-
-    .psychotherapy-image {
-      margin-top: 30px;
-      max-width: 760px;
     }
 
     .psychotherapy-image img {
       display: block;
       width: 100%;
-      height: auto;
-      object-fit: contain;
-      border-radius: 2px;
+      height: 330px;
+      object-fit: cover;
     }
 
-    .psychotherapy h3 {
+    .analytic-box {
+      margin-top: 35px;
+      padding-top: 25px;
+      border-top: 1px solid var(--areia);
+    }
+
+    .analytic-box h3 {
       color: var(--areia);
-      font-size: 30px;
-      margin: 30px 0 12px;
+      font-size: 29px;
+      margin-bottom: 14px;
     }
 
     /* ATUAÇÃO */
@@ -361,10 +358,6 @@
       color: var(--fundo);
     }
 
-    .contact .section-title {
-      color: var(--fundo);
-    }
-
     .contact-content {
       max-width: 700px;
     }
@@ -389,28 +382,28 @@
 
     /* FRASE FINAL */
 
-    .jung-quote {
-      background: #1B3042;
-      color: var(--fundo);
-      padding: 42px 0;
+    .closing {
+      background: var(--azul-medio);
       text-align: center;
+      padding: 65px 0;
     }
 
-    .jung-quote blockquote {
-      max-width: 850px;
+    .closing blockquote {
+      max-width: 800px;
       margin: 0 auto;
+      color: var(--fundo);
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(23px, 3vw, 31px);
-      line-height: 1.45;
+      font-size: 27px;
+      line-height: 1.5;
       font-style: italic;
     }
 
-    .jung-quote p {
+    .closing p {
       color: var(--areia);
-      font-size: 10px;
-      letter-spacing: 1.5px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      margin-top: 18px;
       text-transform: uppercase;
-      margin-top: 15px;
     }
 
     /* RODAPÉ */
@@ -448,15 +441,14 @@
     }
 
     .whatsapp-float svg {
-      width: 31px;
-      height: 31px;
+      width: 30px;
+      height: 30px;
       fill: currentColor;
     }
 
     /* CELULAR */
 
     @media(max-width: 768px) {
-
       .container {
         width: 88%;
       }
@@ -494,10 +486,6 @@
         min-height: auto;
       }
 
-      .hero-text {
-        padding: 0;
-      }
-
       .hero h1 {
         font-size: 43px;
       }
@@ -508,20 +496,6 @@
 
       .hero-image {
         justify-content: center;
-      }
-
-      .hero-image::before {
-        width: 78%;
-        height: 75%;
-        right: 8%;
-        top: 12%;
-      }
-
-      .hero-image::after {
-        width: 70%;
-        height: 68%;
-        right: 13%;
-        top: 17%;
       }
 
       .hero-image img {
@@ -548,12 +522,16 @@
 
       .about-image img {
         max-width: 100%;
-        width: 100%;
-        height: auto;
       }
 
-      .formation {
-        margin-top: 0;
+      .psychotherapy-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .psychotherapy-image img {
+        height: auto;
+        max-height: 330px;
       }
 
       .services-grid {
@@ -561,8 +539,8 @@
         gap: 40px;
       }
 
-      .psychotherapy-image {
-        margin-top: 24px;
+      .closing blockquote {
+        font-size: 23px;
       }
 
       .whatsapp-float {
@@ -574,7 +552,6 @@
     }
 
     @media(max-width: 380px) {
-
       .brand {
         font-size: 20px;
       }
@@ -587,13 +564,10 @@
         gap: 11px;
       }
     }
-
   </style>
 </head>
 
 <body>
-
-  <!-- CABEÇALHO -->
 
   <header>
     <div class="container header-content">
@@ -615,13 +589,10 @@
 
   <main>
 
-    <!-- ABERTURA -->
-
     <section class="hero" id="inicio">
       <div class="container hero-content">
 
         <div class="hero-text">
-
           <h1>Cuidar da saúde mental é investir em você.</h1>
 
           <p>
@@ -631,57 +602,46 @@
           </p>
 
           <a class="button"
-             href="https://wa.me/5527997950282?text=Ol%C3%A1%2C%20Gabriel!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20e%20a%20possibilidade%20de%20agendar%20uma%20primeira%20conversa."
+             href="https://wa.me/5527997950282?text=Ol%C3%A1%2C%20Gabriel!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico."
              target="_blank"
              rel="noopener noreferrer">
             Entre em contato
           </a>
-
         </div>
 
         <div class="hero-image">
-          <img src="nova-foto-inicio.webp.JPG"
-               alt="Imagem que representa a conexão entre mente e cérebro">
+          <img src="consultorio.webp.png" alt="Ambiente do consultório de psicologia">
         </div>
 
       </div>
     </section>
 
-    <!-- SOBRE MIM -->
-
     <section class="about" id="sobre">
       <div class="container about-content">
 
         <div class="about-text">
-
           <h2 class="section-title">Sobre mim</h2>
 
           <div class="section-text">
-
             <p>
-              Sou Gabriel Sagrillo Kirmse, psicólogo clínico, especialista em
-              Psicologia Analítica e Psicossomática. Meu trabalho valoriza a
-              singularidade de cada pessoa e considera a relação entre emoções,
-              história de vida, corpo e relações.
+              Sou Gabriel Sagrillo Kirmse, psicólogo clínico,
+              especialista em Psicologia Analítica e Psicossomática.
             </p>
 
             <p>
-              Acredito na psicoterapia como um espaço de escuta e reflexão,
-              onde cada pessoa pode ampliar a compreensão sobre si mesma e
-              construir novas possibilidades para sua vida.
+              Minha atuação valoriza a singularidade de cada pessoa,
+              considerando sua história, seus conflitos e suas experiências.
+              Acredito na escuta e no encontro como caminhos para ampliar
+              a compreensão sobre si mesmo.
             </p>
-
           </div>
-
         </div>
 
         <div class="about-image">
-          <img src="gabriel.webp.jpg"
-               alt="Gabriel Sagrillo Kirmse, psicólogo clínico">
+          <img src="gabriel.webp.jpg" alt="Gabriel Sagrillo Kirmse, psicólogo clínico">
         </div>
 
         <div class="formation">
-
           <h3>Formação</h3>
 
           <ul>
@@ -690,58 +650,63 @@
             <li>Psicossomática — Instituto Junguiano de Ensino e Pesquisa (IJEP)</li>
             <li>Ansiedade e Depressão — Hospital Israelita Albert Einstein</li>
           </ul>
-
         </div>
 
       </div>
     </section>
-
-    <!-- PSICOTERAPIA -->
 
     <section class="psychotherapy" id="psicoterapia">
       <div class="container psychotherapy-content">
 
         <h2 class="section-title">Psicoterapia</h2>
 
-        <p class="section-text">
-          Cada pessoa chega à terapia com uma história, questões e experiências próprias.
-          O processo terapêutico oferece a possibilidade de olhar para aquilo que causa
-          sofrimento, compreender padrões e conflitos e ampliar a percepção sobre si
-          mesmo e sobre suas relações.
-        </p>
+        <div class="psychotherapy-grid">
 
-        <p class="section-text">
-          Nem sempre é fácil identificar o que está acontecendo ou encontrar palavras
-          para expressar aquilo que sentimos. Não é necessário chegar à terapia com
-          respostas prontas ou saber exatamente por onde começar.
-        </p>
+          <div>
+            <p class="section-text">
+              Cada pessoa chega à terapia com uma história, questões e experiências próprias.
+              O processo terapêutico oferece a possibilidade de olhar para aquilo que causa
+              sofrimento, compreender padrões e conflitos e ampliar a percepção sobre si
+              mesmo e sobre suas relações.
+            </p>
 
-        <p class="section-text">
-          A psicoterapia é um espaço construído ao longo dos encontros, respeitando
-          o tempo, a história e a singularidade de cada pessoa.
-        </p>
+            <p class="section-text">
+              Nem sempre é fácil identificar o que está acontecendo ou encontrar palavras
+              para expressar aquilo que sentimos. Não é necessário chegar à terapia com
+              respostas prontas ou saber exatamente por onde começar.
+            </p>
 
-        <h3>Psicologia Analítica</h3>
+            <p class="section-text">
+              A psicoterapia é um espaço construído ao longo dos encontros, respeitando
+              o tempo, a história e a singularidade de cada pessoa.
+            </p>
+          </div>
 
-        <p class="section-text">
-          A Psicologia Analítica, desenvolvida por Carl Gustav Jung, compreende
-          a vida psíquica para além daquilo de que temos consciência. Essa
-          abordagem considera a importância da história pessoal, dos sonhos,
-          dos símbolos e dos conflitos internos no processo de autoconhecimento.
-          O objetivo é favorecer uma relação mais consciente consigo mesmo,
-          reconhecendo aspectos da própria personalidade e ampliando as
-          possibilidades de desenvolvimento.
-        </p>
+          <div class="psychotherapy-image">
+            <img src="consultorio.webp.png" alt="Ambiente acolhedor do consultório">
+          </div>
 
-        <div class="psychotherapy-image">
-          <img src="consultorio.webp.png"
-               alt="Ambiente do consultório onde acontecem os atendimentos presenciais">
+        </div>
+
+        <div class="analytic-box">
+          <h3>Psicologia Analítica</h3>
+
+          <p class="section-text">
+            Desenvolvida por Carl Gustav Jung, a Psicologia Analítica compreende
+            a psique a partir de suas dimensões conscientes e inconscientes.
+            Nessa perspectiva, sonhos, símbolos, emoções e experiências podem
+            oferecer caminhos para ampliar a compreensão de si mesmo.
+          </p>
+
+          <p class="section-text">
+            O processo terapêutico busca favorecer o autoconhecimento e o
+            desenvolvimento da personalidade, respeitando a singularidade
+            e o percurso de cada indivíduo.
+          </p>
         </div>
 
       </div>
     </section>
-
-    <!-- ATUAÇÃO -->
 
     <section class="services" id="atuacao">
       <div class="container">
@@ -769,8 +734,6 @@
       </div>
     </section>
 
-    <!-- CONTATO -->
-
     <section class="contact" id="contato">
       <div class="container contact-content">
 
@@ -785,7 +748,7 @@
 
           <p>
             <strong>WhatsApp:</strong>
-            <a href="https://wa.me/5527997950282?text=Ol%C3%A1%2C%20Gabriel!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20e%20a%20possibilidade%20de%20agendar%20uma%20primeira%20conversa."
+            <a href="https://wa.me/5527997950282"
                target="_blank"
                rel="noopener noreferrer">
               (27) 99795-0282
@@ -811,39 +774,30 @@
       </div>
     </section>
 
+    <section class="closing">
+      <div class="container">
+        <blockquote>
+          “O encontro de duas personalidades é como o contato de duas substâncias químicas:
+          se houver alguma reação, ambas se transformam.”
+        </blockquote>
+        <p>Carl Gustav Jung</p>
+      </div>
+    </section>
+
   </main>
-
-  <!-- FRASE FINAL DE JUNG -->
-
-  <section class="jung-quote" aria-label="Frase de Carl Gustav Jung">
-    <div class="container">
-
-      <blockquote>
-        “O encontro de duas personalidades é como o contato de duas substâncias químicas:
-        se houver alguma reação, ambas se transformam.”
-      </blockquote>
-
-      <p>Carl Gustav Jung</p>
-
-    </div>
-  </section>
-
-  <!-- RODAPÉ -->
 
   <footer>
     Gabriel Sagrillo Kirmse | Psicólogo Clínico | CRP 16/7110
   </footer>
 
-  <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
-
   <a class="whatsapp-float"
-     href="https://wa.me/5527997950282?text=Ol%C3%A1%2C%20Gabriel!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20e%20a%20possibilidade%20de%20agendar%20uma%20primeira%20conversa."
+     href="https://wa.me/5527997950282"
      target="_blank"
      rel="noopener noreferrer"
      aria-label="Entre em contato pelo WhatsApp">
 
     <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M16.02 3C8.85 3 3.02 8.78 3.02 15.9c0 2.28.6 4.5 1.74 6.48L3 29l6.81-1.77a13.1 13.1 0 0 0 6.21 1.56h.01c7.17 0 13-5.78 13-12.9C29.03 8.77 23.2 3 16.02 3zm0 23.58h-.01a10.9 10.9 0 0 1-5.55-1.52l-.4-.24-4.04 1.05 1.08-3.92-.26-.4a10.63 10.63 0 0 1-1.64-5.65c0-5.95 4.87-10.79 10.83-10.79 2.89 0 5.6 1.12 7.64 3.16a10.7 10.7 0 0 1 3.17 7.63c0 5.95-4.86 10.78-10.82 10.78zm5.94-8.08c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.72.16-.22.32-.83 1.05-1.02 1.27-.19.22-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.84-1.59-1.88-1.78-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.22-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.53-.54-.72-.55h-.61c-.21 0-.56.08-.86.4-.3.32-1.12 1.1-1.12 2.68s1.15 3.1 1.31 3.31c.16.22 2.26 3.44 5.48 4.82.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.29-.22-.61-.38z"/>
+      <path d="M16 3C8.83 3 3 8.73 3 15.8c0 2.49.73 4.81 2 6.77L3.3 29l6.63-1.73A13.2 13.2 0 0 0 16 28.8c7.17 0 13-5.73 13-12.8S23.17 3 16 3zm0 23.5c-1.93 0-3.82-.52-5.46-1.5l-.39-.23-3.94 1.03 1.05-3.8-.26-.4A10.45 10.45 0 0 1 5.3 15.8C5.3 10 10.1 5.3 16 5.3S26.7 10 26.7 15.8 21.9 26.5 16 26.5zm5.88-7.83c-.32-.16-1.9-.93-2.2-1.04-.3-.1-.51-.16-.73.16-.22.32-.84 1.04-1.03 1.25-.19.22-.38.24-.7.08-.32-.16-1.35-.49-2.57-1.56-.95-.83-1.59-1.85-1.78-2.17-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.22-.32.32-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.72-1-2.35-.26-.62-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.32-1.14 1.1-1.14 2.67s1.17 3.1 1.33 3.32c.16.22 2.3 3.48 5.57 4.88.78.33 1.39.53 1.86.68.78.24 1.49.21 2.05.13.63-.1 1.9-.77 2.17-1.51.27-.74.27-1.37.19-1.51-.08-.13-.3-.22-.62-.38z"/>
     </svg>
 
   </a>
