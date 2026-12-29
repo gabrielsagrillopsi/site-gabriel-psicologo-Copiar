@@ -151,7 +151,7 @@
       margin-bottom: 30px;
     }
 
-    /* ELEMENTOS VISUAIS ATRÁS DA FOTO */
+    /* ELEMENTO GRÁFICO ATRÁS DA FOTO */
 
     .hero-image {
       display: flex;
@@ -257,13 +257,6 @@
       margin-bottom: 18px;
     }
 
-    .professional-crp {
-      color: var(--areia);
-      font-size: 11px;
-      letter-spacing: .5px;
-      margin-top: 18px;
-    }
-
     .about-image {
       width: 100%;
       margin: 25px 0 35px;
@@ -314,6 +307,53 @@
       margin-bottom: 18px;
     }
 
+    /* RAMO BOTÂNICO */
+
+    .branch-divider {
+      width: 150px;
+      margin: 35px auto 30px;
+      opacity: .95;
+    }
+
+    .branch-divider svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* PSICOLOGIA ANALÍTICA */
+
+    .psychotherapy h3 {
+      color: var(--areia);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      font-weight: 500;
+      margin: 0 0 12px;
+    }
+
+    .individuation-quote {
+      margin-top: 30px;
+      padding: 22px 26px;
+      border-left: 2px solid var(--areia);
+      background: rgba(27, 48, 66, .22);
+      max-width: 760px;
+    }
+
+    .individuation-quote blockquote {
+      color: var(--fundo);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(23px, 3vw, 29px);
+      line-height: 1.4;
+      font-style: italic;
+    }
+
+    .individuation-quote p {
+      color: var(--areia);
+      font-size: 10px;
+      letter-spacing: .6px;
+      margin-top: 10px;
+    }
+
     /* ATUAÇÃO */
 
     .services {
@@ -342,39 +382,6 @@
       line-height: 2;
       font-weight: 300;
       color: var(--texto);
-    }
-
-    /* PSICOLOGIA ANALÍTICA E INDIVIDUAÇÃO */
-
-    .psychotherapy h3 {
-      color: var(--areia);
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 30px;
-      font-weight: 500;
-      margin: 30px 0 12px;
-    }
-
-    .individuation-quote {
-      margin-top: 30px;
-      padding: 22px 26px;
-      border-left: 2px solid var(--areia);
-      background: rgba(27, 48, 66, .22);
-      max-width: 760px;
-    }
-
-    .individuation-quote blockquote {
-      color: var(--fundo);
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(23px, 3vw, 29px);
-      line-height: 1.4;
-      font-style: italic;
-    }
-
-    .individuation-quote p {
-      color: var(--areia);
-      font-size: 10px;
-      letter-spacing: .6px;
-      margin-top: 10px;
     }
 
     /* CONTATO */
@@ -436,13 +443,18 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 25px;
       box-shadow: 0 4px 15px rgba(0,0,0,.18);
       transition: transform .3s;
     }
 
     .whatsapp-float:hover {
       transform: scale(1.08);
+    }
+
+    .whatsapp-float svg {
+      display: block;
+      width: 31px;
+      height: 31px;
     }
 
     /* CELULAR */
@@ -548,6 +560,11 @@
         margin-top: 0;
       }
 
+      .branch-divider {
+        width: 135px;
+        margin: 30px auto 25px;
+      }
+
       .services-grid {
         grid-template-columns: 1fr;
         gap: 40px;
@@ -558,6 +575,11 @@
         height: 52px;
         right: 18px;
         bottom: 18px;
+      }
+
+      .whatsapp-float svg {
+        width: 29px;
+        height: 29px;
       }
     }
 
@@ -601,6 +623,8 @@
 
   <main>
 
+    <!-- ABERTURA -->
+
     <section class="hero" id="inicio">
       <div class="container hero-content">
 
@@ -629,6 +653,8 @@
 
       </div>
     </section>
+
+    <!-- SOBRE MIM -->
 
     <section class="about" id="sobre">
       <div class="container about-content">
@@ -676,6 +702,8 @@
       </div>
     </section>
 
+    <!-- PSICOTERAPIA -->
+
     <section class="psychotherapy" id="psicoterapia">
       <div class="container psychotherapy-content">
 
@@ -699,6 +727,26 @@
           o tempo, a história e a singularidade de cada pessoa.
         </p>
 
+        <!-- RAMO BOTÂNICO -->
+
+        <div class="branch-divider" aria-hidden="true">
+          <svg viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg">
+            <g fill="none" stroke="#D8C7B5" stroke-width="1.4"
+               stroke-linecap="round" stroke-linejoin="round">
+
+              <path d="M35 100 C57 81 77 58 105 12"/>
+
+              <path d="M53 82 C34 77 27 65 31 55 C47 56 56 68 53 82Z"/>
+              <path d="M69 64 C51 57 49 44 55 35 C70 40 76 51 69 64Z"/>
+              <path d="M85 43 C73 32 78 20 88 14 C99 25 97 36 85 43Z"/>
+              <path d="M77 53 C96 51 105 40 102 29 C86 30 78 40 77 53Z"/>
+
+            </g>
+          </svg>
+        </div>
+
+        <!-- PSICOLOGIA ANALÍTICA -->
+
         <h3>Psicologia Analítica</h3>
 
         <p class="section-text">
@@ -718,6 +766,8 @@
 
       </div>
     </section>
+
+    <!-- ATUAÇÃO -->
 
     <section class="services" id="atuacao">
       <div class="container">
@@ -744,6 +794,8 @@
 
       </div>
     </section>
+
+    <!-- CONTATO -->
 
     <section class="contact" id="contato">
       <div class="container contact-content">
@@ -787,16 +839,24 @@
 
   </main>
 
+  <!-- RODAPÉ -->
+
   <footer>
     Gabriel Sagrillo Kirmse | Psicólogo Clínico | CRP 16/7110
   </footer>
+
+  <!-- BOTÃO WHATSAPP COM ÍCONE SVG -->
 
   <a class="whatsapp-float"
      href="https://wa.me/5527997950282?text=Ol%C3%A1%2C%20Gabriel!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20e%20a%20possibilidade%20de%20agendar%20uma%20primeira%20conversa."
      target="_blank"
      rel="noopener noreferrer"
      aria-label="Entre em contato pelo WhatsApp">
-    ☎
+
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="white">
+      <path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.8 12.8 0 1 0 16 3.2Zm0 23.3c-2 0-4-.5-5.7-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.4 10.4 0 1 1 16 26.5Zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.8.3 1.4.5 1.8.6.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.2-.3-.3-.6-.4Z"/>
+    </svg>
+
   </a>
 
 </body>
